@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "full_name": "JetBrains/kotlin",
+    "description": "The Kotlin Programming Language",
+    "stargazers_count": 48000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 2,
+    "full_name": "square/okhttp",
+    "description": "Square's meticulous HTTP client for the JVM, Android, and GraalVM",
+    "stargazers_count": 45000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 3,
+    "full_name": "square/retrofit",
+    "description": "A type-safe HTTP client for Android and JVM",
+    "stargazers_count": 42000,
+    "language": "Java"
+  },
+  {
+    "id": 4,
+    "full_name": "google/gson",
+    "description": "A Java serialization/deserialization library to convert Java Objects into JSON and back",
+    "stargazers_count": 23000,
+    "language": "Java"
+  },
+  {
+    "id": 5,
+    "full_name": "ReactiveX/RxJava",
+    "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM",
+    "stargazers_count": 47000,
+    "language": "Java"
+  },
+  {
+    "id": 6,
+    "full_name": "apache/kafka",
+    "description": "Mirror of Apache Kafka",
+    "stargazers_count": 27000,
+    "language": "Java"
+  },
+  {
+    "id": 7,
+    "full_name": "spring-projects/spring-boot",
+    "description": "Spring Boot",
+    "stargazers_count": 72000,
+    "language": "Java"
+  },
+  {
+    "id": 8,
+    "full_name": "elastic/elasticsearch",
+    "description": "Free and Open, Distributed, RESTful Search Engine",
+    "stargazers_count": 67000,
+    "language": "Java"
+  },
+  {
+    "id": 9,
+    "full_name": "netty/netty",
+    "description": "Netty project - an event-driven asynchronous network application framework",
+    "stargazers_count": 32000,
+    "language": "Java"
+  },
+  {
+    "id": 10,
+    "full_name": "square/leakcanary",
+    "description": "A memory leak detection library for Android",
+    "stargazers_count": 29000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 11,
+    "full_name": "Kotlin/kotlinx.coroutines",
+    "description": "Library support for Kotlin coroutines",
+    "stargazers_count": 12500,
+    "language": "Kotlin"
+  },
+  {
+    "id": 12,
+    "full_name": "bumptech/glide",
+    "description": "An image loading and caching library for Android focused on smooth scrolling",
+    "stargazers_count": 34000,
+    "language": "Java"
+  },
+  {
+    "id": 13,
+    "full_name": "CymChad/BaseRecyclerViewAdapterHelper",
+    "description": "BRVAH:Powerful and flexible RecyclerAdapter",
+    "stargazers_count": 24000,
+    "language": "Java"
+  },
+  {
+    "id": 14,
+    "full_name": "alibaba/fastjson",
+    "description": "A fast JSON parser/generator for Java",
+    "stargazers_count": 25500,
+    "language": "Java"
+  },
+  {
+    "id": 15,
+    "full_name": "greenrobot/EventBus",
+    "description": "Event bus for Android and Java that simplifies communication between Activities, Fragments, Threads, Services, etc.",
+    "stargazers_count": 24500,
+    "language": "Java"
+  },
+  {
+    "id": 16,
+    "full_name": "android/architecture-components-samples",
+    "description": "Samples for Android Architecture Components",
+    "stargazers_count": 23000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 17,
+    "full_name": "material-components/material-components-android",
+    "description": "Modular and customizable Material Design UI components for Android",
+    "stargazers_count": 15500,
+    "language": "Java"
+  },
+  {
+    "id": 18,
+    "full_name": "Kotlin/anko",
+    "description": "Pleasant Android application development",
+    "stargazers_count": 15900,
+    "language": "Kotlin"
+  },
+  {
+    "id": 19,
+    "full_name": "Kotlin/kotlinx.serialization",
+    "description": "Kotlin multiplatform / multi-format serialization",
+    "stargazers_count": 4900,
+    "language": "Kotlin"
+  },
+  {
+    "id": 20,
+    "full_name": "InsertKoinIO/koin",
+    "description": "Koin - a pragmatic lightweight dependency injection framework for Kotlin",
+    "stargazers_count": 8200,
+    "language": "Kotlin"
+  }
+]
